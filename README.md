@@ -1,4 +1,6 @@
 <div align="center">
+  <img src="docs/imagens/snowfall.webp" width="360"
+       alt="Snowfall — A Christmas Puzzle">
   <h1>Snowfall</h1>
   <p>Encaixa as peças, completa linhas e guarda uma estrela para quando o tabuleiro começar a encher.<br>Um jogo web de Natal para computador e telemóvel, em português de Portugal.</p>
   <p>
