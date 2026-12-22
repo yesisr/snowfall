@@ -1,12 +1,12 @@
 <div align="center">
   <h1>Snowfall</h1>
-  <p>Encaixa as peças, completa linhas e guarda uma estrela para quando o tabuleiro começar a encher.<br>Um jogo de Natal para computador e telemóvel, em português de Portugal.</p>
+  <p>Encaixa as peças, completa linhas e guarda uma estrela para quando o tabuleiro começar a encher.<br>Um jogo web de Natal para computador e telemóvel, em português de Portugal.</p>
   <p>
     <img src="https://img.shields.io/badge/HTML5-B44030?logo=html5&amp;logoColor=white" alt="HTML5">
     <img src="https://img.shields.io/badge/CSS-2458A7?logo=css&amp;logoColor=white" alt="CSS">
     <img src="https://img.shields.io/badge/JavaScript-26634B?logo=javascript&amp;logoColor=white" alt="JavaScript">
   </p>
-  <!-- Após a publicação, substitui o parágrafo seguinte por <p><a href="URL_GITHUB_PAGES"><strong>Jogar Snowfall</strong></a></p> -->
+  <!-- <p><a href="URL_GITHUB_PAGES"><strong>Jogar Snowfall</strong></a></p> -->
   <p><strong>Jogar Snowfall</strong> · Em breve no GitHub Pages</p>
   <p>
     <a href="#capturas">Capturas</a> ·
@@ -76,7 +76,7 @@ O jogo está num único ficheiro HTML, com CSS e JavaScript. O cenário e as pe�
 
 Queria comparar dois modelos de IA a correr no meu computador. Pedi ao Muse Glimmer e ao Qwen que criassem um jogo de blocos com tema natalício a partir das mesmas instruções. Escolhi a versão do Qwen pela forma como organizou o menu e o tabuleiro. O Qwen gerou a maior parte do código.
 
-Testei o jogo no computador e no telemóvel. Uma das falhas que encontrei só aparecia ao eliminar várias linhas de uma vez. Por vezes, uma linha completa ficava no tabuleiro até à jogada seguinte. Usei o ChatGPT para identificar a causa, corrigir o código e criar testes automáticos para esta e outras situações.
+Testei o jogo no computador e no telemóvel. Uma das falhas que encontrei só aparecia ao eliminar várias linhas de uma vez. Por vezes, uma linha completa ficava no tabuleiro até à jogada seguinte. Usei o GPT para identificar a causa, corrigir o código e criar testes automáticos para esta e outras situações.
 
 | Componente | Configuração |
 | --- | --- |
@@ -86,9 +86,8 @@ Testei o jogo no computador e no telemóvel. Uma das falhas que encontrei só ap
 | Modelo de comparação | Muse Glimmer 1.5 30B |
 | Inferência local | llama.cpp com Vulkan |
 | Interface | Open WebUI |
-| Revisão de código, correções e testes | ChatGPT |
+| Revisão de código, correções e testes | gpt-6.3-astra |
+| Nível de raciocínio do GPT | `medium` |
 | Placa gráfica | AMD Radeon RX 9060 XT com 16 GB de VRAM |
 | Processador | AMD Ryzen 5 5500 |
 | Memória RAM | 16 GB |
-
-A IA foi usada apenas durante o desenvolvimento. Para jogar, basta um navegador.
