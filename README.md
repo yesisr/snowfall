@@ -5,9 +5,14 @@
     <img src="https://img.shields.io/badge/HTML5-B44030?logo=html5&amp;logoColor=white" alt="HTML5">
     <img src="https://img.shields.io/badge/CSS-2458A7?logo=css&amp;logoColor=white" alt="CSS">
     <img src="https://img.shields.io/badge/JavaScript-26634B?logo=javascript&amp;logoColor=white" alt="JavaScript">
+    <img src="https://github.com/yesisr/snowfall/actions/workflows/pages.yml/badge.svg"
+     alt="Estado da publicação">
   </p>
-  <!-- <p><a href="URL_GITHUB_PAGES"><strong>Jogar Snowfall</strong></a></p> -->
-  <p><strong>Jogar Snowfall</strong> · Em breve no GitHub Pages</p>
+  <p>
+  <a href="https://yesisr.github.io/snowfall/">
+    <strong>Jogar Snowfall</strong>
+  </a>
+</p>
   <p>
     <a href="#capturas">Capturas</a> ·
     <a href="#como-jogar">Como jogar</a> ·
