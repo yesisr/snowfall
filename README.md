@@ -1,6 +1,7 @@
 <div align="center">
   <img src="docs/imagens/snowfall.png" width="360"
        alt="Snowfall">
+  <h1> </h1>
   <p>Encaixa as peças, completa linhas e guarda uma estrela para quando o tabuleiro começar a encher.<br>Um jogo web de Natal para computador e telemóvel, em português de Portugal.</p>
   <p>
     <img src="https://img.shields.io/badge/HTML5-B44030?logo=html5&amp;logoColor=white" alt="HTML5">
